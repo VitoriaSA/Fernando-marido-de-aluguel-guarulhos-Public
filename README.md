@@ -1,8 +1,8 @@
 # Site Fernando Marido de Aluguel Guarulhos
 
-![GitHub repo size](https://img.shields.io/github/repo-size/VitoriaSA/fernandomaridodealuguelguarulhos?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/VitoriaSA/fernandomaridodealuguelguarulhos?style=for-the-badge)
-![GitHub Repo stars](https://img.shields.io/github/stars/VitoriaSA/fernandomaridodealuguelguarulhos?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/VitoriaSA/Fernandomaridodealuguelguarulhos-Public?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/VitoriaSA/Fernandomaridodealuguelguarulhos-Public?style=for-the-badge)
+![GitHub Repo stars](https://img.shields.io/github/stars/VitoriaSA/Fernandomaridodealuguelguarulhos-Public?style=for-the-badge)
 
 Landing page criada para o **Fernando, Marido de Aluguel em Guarulhos e região**, profissional com mais de 20 anos de experiência em reparos, instalações, montagem e pintura.
 
