@@ -50,7 +50,7 @@ A identidade parte do panfleto e do mascote que o Fernando já usa nas divulgaç
 **Elementos gráficos:**
 - Mascote do Fernando com o fundo removido, integrado ao banner com sombra e luz suave.
 - Ícones circulares em azul-marinho e em degradê azul, no mesmo estilo visual.
-- Ícones oficiais de WhatsApp, Google, Instagram e Facebook.
+- Ícones de WhatsApp, Google, Instagram e Facebook.
 - Fotos reais de serviços executados nos cartões.
 
 ### 🔹 Decisões de design e experiência
@@ -65,18 +65,9 @@ A identidade parte do panfleto e do mascote que o Fernando já usa nas divulgaç
 
 - Botão flutuante de WhatsApp animado.
 - Formulário que gera o link de WhatsApp com a mensagem.
-- Carrossel de avaliações com setas.
+- Carrossel de avaliações.
 - Cartões de serviço gerados dinamicamente.
-- Ano do rodapé atualizado automaticamente.
 - Layout responsivo.
-
-### 🔹 SEO
-
-- Título e descrição voltados para "marido de aluguel em Guarulhos".
-- Open Graph e Twitter Card, com imagem de capa para pré-visualização em redes e WhatsApp.
-- Dados estruturados do negócio (`LocalBusiness`).
-- `sitemap.xml` e `robots.txt`.
-- Cadastro no Google Search Console e link no Perfil da Empresa.
 
 ### 🔹 Tecnologias
 
