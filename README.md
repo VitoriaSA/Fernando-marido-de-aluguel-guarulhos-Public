@@ -53,14 +53,6 @@ A identidade parte do panfleto e do mascote que o Fernando já usa nas divulgaç
 - Ícones de WhatsApp, Google, Instagram e Facebook.
 - Fotos reais de serviços executados nos cartões.
 
-### 🔹 Decisões de design e experiência
-
-- **Foco na conversão:** o WhatsApp aparece no cabeçalho, no banner, nos cartões de serviço, no vídeo, no contato e em um botão flutuante que pisca.
-- **Prova social:** nota e comentários do Google logo após a apresentação do trabalho.
-- **Formulário simples:** nome, local, serviço e detalhes, que viram uma mensagem pronta no WhatsApp, sem cadastro e sem servidor.
-- **Mobile primeiro:** a maioria dos clientes chega pelo celular, então o layout se adapta a telas pequenas e o carrossel mostra uma avaliação por vez.
-- **Acessibilidade:** textos alternativos nas imagens, contraste alto e animação reduzida para quem prefere menos movimento.
-
 ### 🔹 Funcionalidades
 
 - Botão flutuante de WhatsApp animado.
